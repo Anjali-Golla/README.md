@@ -49,14 +49,28 @@ Computer Science Student | Aspiring Python Full-Stack Developer | AI/ML Enthusia
 ### Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### Backend Development and Databases
+### Backend Development — Currently Learning
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=fastapi" />
 </p>
+
+- HTTP and HTTPS
+- REST APIs
+- FastAPI
+- Pydantic
+
+### Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+- SQL
+- PostgreSQL
 
 ### AI, Machine Learning and Data Science
 
