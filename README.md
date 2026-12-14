@@ -101,9 +101,8 @@ Computer Science Student | Aspiring Python Full-Stack Developer | AI/ML Enthusia
 ### Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,ubuntu,postman" />
 </p>
-
 ## 📚 Currently Learning
 
 - Python Full-Stack Development
